@@ -1,12 +1,48 @@
 # Features
 
-Everything on this page is in the public 1.9.9.5 version. Planned work is in the [roadmap](../ROADMAP.md).
+Everything on this page is in the public 1.9.9.6 version. Planned work is in the [roadmap](../ROADMAP.md).
 
 ## Generate speech
 
 <img src="../assets/screenshots/01-generate-speech.png" alt="Generate speech with a blacksmith voice" width="100%">
 
 Up to 2,000 characters at a time, in ten languages. Set expression, speed, pitch and volume.
+
+A bar shows how much speech has been made and an estimate of the time left. **Stop** ends it straight away.
+
+## Dialogue Studio
+
+<img src="../assets/screenshots/20-dialogue-write.png" alt="Writing a branching conversation with a blacksmith" width="100%">
+
+Write a conversation line by line. Give each character a voice, add choices for the player, and say where each one leads. You can use generated speech or your own recordings.
+
+### Timing
+
+<img src="../assets/screenshots/21-dialogue-timeline.png" alt="Timeline with waveforms, pauses, subtitles and answer windows" width="100%">
+
+Set the pause before and after a line, when subtitles show, when choices appear, how long the player has, when skipping is allowed, and what happens if nobody answers. Times are kept to the millisecond and apart from the audio, so changing one never changes a recording.
+
+### Preview
+
+<img src="../assets/screenshots/22-dialogue-preview.png" alt="Playing the conversation with subtitles and choices" width="100%">
+
+Play it the way a player would, with the mouse or keyboard. Skip, replay a line, or let it move on by itself.
+
+### Compare and check
+
+<img src="../assets/screenshots/24-dialogue-compare.png" alt="Two sets of timing compared side by side" width="100%">
+
+Try different pauses side by side, with total length, speech, silence and waiting time. Reading time is an estimate and is marked as one.
+
+<img src="../assets/screenshots/25-dialogue-check.png" alt="Checks for a conversation" width="100%">
+
+Checks look for overlaps, long silences, short subtitles, missing speech, clipping, and answers that lead nowhere. You choose the limits.
+
+### Export
+
+<img src="../assets/screenshots/26-dialogue-export.png" alt="Export options" width="100%">
+
+Named clips or the whole conversation as WAV, FLAC or MP3. SRT and WebVTT subtitles. CSV, JSON, and files shaped for Unreal Engine DataTables, Unity and Godot. You import these yourself. Nothing connects to an engine.
 
 ## Voice design
 

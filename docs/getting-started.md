@@ -34,24 +34,15 @@ The app asks you to confirm that you have permission to use the voice. For your 
 
 Choose **Export audio** and save it as WAV, MP3 or FLAC. For game engines, WAV is the safest choice.
 
-## 5. Try a conversation
+## 5. Play with a conversation
 
-1. In the **Voice library**, install **Hamish** and **Freya** with **Install selected**.
-2. Open **Production** and choose **Dialogue**.
-3. Paste this:
+1. Open **Dialogue Studio** and choose the example. A blacksmith and a customer talk, and you answer. The speech is already there, so nothing has to be generated.
+2. Open **Preview** and press **Play**. Answer with the mouse or the number keys.
+3. Open **Timeline**, make the pause after a line longer, and play it again. The recording has not changed.
 
-   ```
-   Hamish: The forge is cold. Come back at dawn.
-   Freya: I need a sword tonight.
-   Hamish: If you want a sword tonight, you're working the bellows.
-   Freya: Then hand me the bellows.
-   ```
+<img src="../assets/screenshots/20-dialogue-write.png" alt="Dialogue Studio with the blacksmith conversation, its characters, lines and timing" width="100%">
 
-4. Set the gap, tick the permission box and choose **Generate production**.
-
-<img src="../assets/screenshots/08-dialogue-production.png" alt="A four-line scene ready to generate" width="100%">
-
-[Hear this scene](../assets/audio/dialogue-forge.mp3)
+To write your own, add characters, give each one a voice, type the lines and choose **Generate**.
 
 ## Writing better voice descriptions
 

@@ -1,6 +1,6 @@
 # Known limitations
 
-For version 1.9.9.5, a development pre-release.
+For version 1.9.9.6, a development pre-release.
 
 ## Speech
 
@@ -8,12 +8,13 @@ For version 1.9.9.5, a development pre-release.
 - Expression and accents follow your description loosely.
 - Very short lines, unusual names, numbers and abbreviations can be misread. [Pronunciations](features.md#pronunciations) help.
 - Up to 2,000 characters at a time. Use Production for longer scripts.
-- A single generation cannot be stopped halfway. Production jobs can be paused between lines.
+- The time left is an estimate. Speech length depends on the voice and the text.
 
 ## Dialogue
 
-- One gap setting for the whole scene. You cannot set the pause for one line, or test when a player can answer. This is [being worked on](../ROADMAP.md).
-- No timeline, subtitles, branching or data export yet.
+- The preview is a stand-in for a game's dialogue box. Your engine will have its own timing on top.
+- Engine files are for importing by hand. They have not been tested in every version of Unreal Engine, Unity or Godot.
+- A saved voice keeps the delivery of its recording. Written direction is kept as a note and exported, but does not change how a saved voice speaks.
 
 ## Hardware
 

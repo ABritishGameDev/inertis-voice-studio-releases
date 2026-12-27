@@ -8,7 +8,7 @@
 > **Before you download:** the setup file is tiny, but on first run it downloads **10 GB or more** (its own Python, PyTorch and the speech models) and needs **30 to 45 GB of free space**. After that, speech generation works offline.
 
 <p align="center">
-<a href="https://github.com/ABritishGameDev/inertis-voice-studio-releases/releases/download/v1.9.9.5/Inertis_Voice_Studio_Setup_v1.9.9.5.exe"><img src="assets/branding/button-download.png" alt="Download Voice Studio 1.9.9.5 for Windows" height="46"></a>
+<a href="https://github.com/ABritishGameDev/inertis-voice-studio-releases/releases/download/v1.9.9.6/Inertis_Voice_Studio_Setup_v1.9.9.6.exe"><img src="assets/branding/button-download.png" alt="Download Voice Studio 1.9.9.6 for Windows" height="46"></a>
 </p>
 
 <p align="center">
@@ -42,15 +42,19 @@ There is no account, API key, subscription or character limit per month, and you
 
 <img src="assets/demonstrations/generate-a-clip.gif" alt="Typing The forge is cold, come back at dawn, generating it, and opening the finished waveform in the audio editor" width="100%">
 
+**Set the timing of a conversation, then play it.** Pauses are separate from the speech, so nothing is generated again.
+
+<img src="assets/demonstrations/test-dialogue-timing.gif" alt="Playing a blacksmith conversation in Dialogue Studio, with subtitles and player choices" width="100%">
+
 **Reuse a saved voice** so a character sounds the same in every line.
 
 <img src="assets/demonstrations/reuse-a-voice.gif" alt="Choosing the Hamish voice from the library and loading it into Generate speech" width="100%">
 
-<sub>Recorded from the public 1.9.9.5 version on Windows. The wait while speech is generated is shortened: this 4 second clip took 4 minutes 13 seconds, including loading the model, on a very small cloud computer with one processor core and no graphics card. [Watch the overview video](assets/demonstrations/overview.mp4).</sub>
+<sub>Dialogue Studio was recorded with 1.9.9.6 on Windows, without its sound. The other clips were recorded with 1.9.9.5, which uses the same speech models. The wait while speech is generated is shortened: this 4 second clip took 4 minutes 13 seconds, including loading the model, on a very small cloud computer with one processor core and no graphics card. [Watch the overview video](assets/demonstrations/overview.mp4).</sub>
 
 ## Hear it
 
-Every clip was made with Voice Studio 1.9.9.5 and its original synthetic voices. No real person was copied, and the clips are only converted to MP3.
+Every clip was made with Voice Studio 1.9.9.5, which uses the same speech models, and its original synthetic voices. No real person was copied, and the clips are only converted to MP3.
 
 | Clip | Line | Listen |
 | --- | --- | --- |
@@ -78,11 +82,25 @@ Every clip was made with Voice Studio 1.9.9.5 and its original synthetic voices.
 | **Voice design** | Make an original voice from a description, then save it to use again |
 | **Voice copying** | *Teach my voice* learns from short recordings. **Only use your own voice, or one you have clear permission to copy** |
 | **Narration** | Long scripts are split into parts and joined. You can pause and resume |
-| **Dialogue** | One line each, such as `Hamish: The forge is cold.`, with saved voices |
+| **Dialogue** | Dialogue Studio for timing, choices and subtitles, or a quick scene in Production |
 | **Batch** | One separate file per line, useful for short game barks |
 | **Export** | WAV, MP3 or FLAC |
 
-**Can I change the pause after a line without generating the speech again?** Not in this version. You can set one gap for a whole dialogue. Separate timing for each line, with an interactive preview, is [what we are working on next](ROADMAP.md).
+## Can I test the pause after a line on its own?
+
+A game developer on Reddit asked us this, and the answer is yes. In **Dialogue Studio** every pause, subtitle time, answer window and skip setting is kept apart from the recording. Change them as often as you like and play the result. The speech is not generated again.
+
+<img src="assets/screenshots/21-dialogue-timeline.png" alt="Dialogue Studio timeline with waveforms, pauses, subtitles and the time the player has to answer" width="100%">
+
+| You can set | For example |
+| --- | --- |
+| **Pause before and after each line** | 400 ms of silence before the blacksmith answers |
+| **When choices appear** | While the line is still playing, or after it |
+| **How long the player has** | Five seconds, then a default answer |
+| **Subtitles** | When they appear and disappear |
+| **Skipping** | Whether, and from when, the player can skip |
+
+[How Dialogue Studio works](docs/features.md#dialogue-studio)
 
 ### Model licences are separate from the app
 
@@ -94,6 +112,7 @@ Voice Studio is free, proprietary software. The Qwen3-TTS models it downloads ar
 | --- | --- |
 | <img src="assets/screenshots/02-voice-library.png" alt="Voice library listing original voices by category and accent"> **Voice library.** 30 original voice designs, made on your PC when you want them, plus your own. | <img src="assets/screenshots/04-voice-design.png" alt="A storyteller voice description with a calm delivery"> **Voice design.** Describe age, tone, accent and mood, then set expression, speed and pitch. |
 | <img src="assets/screenshots/06-waveform-editor.png" alt="The waveform of a generated clip in the audio editor"> **Audio editor.** Trim, change speed and volume, and normalise. The original is kept. | <img src="assets/screenshots/08-dialogue-production.png" alt="A four-line scene for Hamish and Freya in the Production workspace"> **Production.** Narration, dialogue and batch jobs. |
+| <img src="assets/screenshots/24-dialogue-compare.png" alt="Two timings of the same conversation compared side by side"> **Compare timings.** Total length, silence and waiting time, side by side. | <img src="assets/screenshots/26-dialogue-export.png" alt="Dialogue export options for audio, subtitles and game data"> **Export for games.** Named clips, subtitles, CSV and JSON. |
 | <img src="assets/screenshots/07-history.png" alt="History listing generated clips with their text and length"> **History.** Every clip, with its text and settings, searchable. | <img src="assets/screenshots/05-teach-my-voice.png" alt="Teach my voice with a reading prompt and a permission checkbox"> **Teach my voice.** Guided recording, with a permission check first. |
 
 [See every feature](docs/features.md)
@@ -124,22 +143,22 @@ You do not need to install Python or anything else yourself. AMD and Intel graph
 
 ## Installation
 
-1. [Download the setup file](https://github.com/ABritishGameDev/inertis-voice-studio-releases/releases/download/v1.9.9.5/Inertis_Voice_Studio_Setup_v1.9.9.5.exe) from this repository.
+1. [Download the setup file](https://github.com/ABritishGameDev/inertis-voice-studio-releases/releases/download/v1.9.9.6/Inertis_Voice_Studio_Setup_v1.9.9.6.exe) from this repository.
 2. Run it. It is **not code-signed yet**, so SmartScreen may warn about an unknown publisher. If you downloaded it from this page, choose **More info**, then **Run anyway**. Keep your antivirus on.
 3. Choose a folder on a drive with 30 to 45 GB free, pick the optional parts you want, and choose **Install / continue**.
 4. Stay connected until it finishes. If the download stops, run the setup again and choose the same folder. Finished downloads are reused.
 
-SHA-256: `441dec254c986c7bcd5c1d7ab54f31d191e484dbf30caf9a6dc1fbde7453d93d`
+SHA-256: `0e55dd0389f9ced3a0b140faebb8257ca59030b7b28d9bbcb9d503c94ca1666f`
 
 [Checking the file, updating and uninstalling](INSTALLATION.md)
 
 ## Compatibility
 
-Speech in English, Chinese, Japanese, Korean, German, French, Russian, Portuguese, Spanish and Italian. Exports to WAV, MP3 and FLAC, which game engines and editors can import. There is no plugin for Unreal, Unity or Godot. [Compatibility tables](docs/compatibility.md)
+Speech in English, Chinese, Japanese, Korean, German, French, Russian, Portuguese, Spanish and Italian. Exports to WAV, MP3 and FLAC, which game engines and editors can import. Dialogue Studio also writes subtitles and data files shaped for Unreal Engine, Unity and Godot. You import them yourself. There is no plugin. [Compatibility tables](docs/compatibility.md)
 
 ## Included examples
 
-[Example scripts](docs/examples.md) for a blacksmith scene, narration and game barks, with the voice descriptions used for the samples above.
+Dialogue Studio has a ready-made blacksmith conversation you can play straight away. There are also [example scripts](docs/examples.md) for a blacksmith scene, narration and game barks, with the voice descriptions used for the samples above.
 
 ## Frequently asked questions
 
@@ -158,7 +177,6 @@ Speech in English, Chinese, Japanese, Korean, German, French, Russian, Portugues
 - The setup is large and takes a while.
 - Speech without a graphics card is slow.
 - The same line can sound a little different each time you generate it.
-- Timing is one gap for a whole dialogue, not per line.
 - Emotion and accent follow your description loosely. Some descriptions work better than others.
 
 [Full list](docs/known-limitations.md)
@@ -173,7 +191,7 @@ Speech in English, Chinese, Japanese, Korean, German, French, Russian, Portugues
 
 ## Roadmap
 
-The next big step is Dialogue Studio: adjust the pause after a line, and when the player can answer, without generating the speech again. The full list, with released and planned work kept apart, is in [ROADMAP.md](ROADMAP.md).
+Next up are testing on more graphics cards and a code-signed setup file. The full list, with released and planned work kept apart, is in [ROADMAP.md](ROADMAP.md).
 
 ## Support development
 

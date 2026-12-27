@@ -1,6 +1,6 @@
 # System requirements
 
-For version 1.9.9.5.
+For version 1.9.9.6.
 
 | | Minimum | Recommended |
 | --- | --- | --- |

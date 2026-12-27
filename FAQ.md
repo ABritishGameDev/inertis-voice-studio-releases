@@ -26,11 +26,11 @@
 
 ## Dialogue and games
 
-**Can I test the gap after a line separately from the clip?** Not yet. A game developer asked us for this, and it is the main thing we are building next. Today, Production has one gap setting for a whole dialogue.
+**Can I test the gap after a line separately from the clip?** Yes. In **Dialogue Studio** every pause, subtitle time, answer window and skip setting is kept apart from the recording. Change them as often as you like and play the result. The speech is not generated again.
 
-**Does it export subtitles or data tables?** Not in this version. Both are planned.
+**Does it export subtitles or data tables?** Yes. Dialogue Studio writes SRT and WebVTT subtitles, CSV and JSON, a CSV for Unreal Engine DataTables, and JSON for Unity and Godot.
 
-**Is there an Unreal, Unity or Godot plugin?** No. Export WAV files and import them as usual.
+**Is there an Unreal, Unity or Godot plugin?** No. You import the exported files yourself.
 
 **Can I make lots of short lines at once?** Yes. In **Production** choose **Batch** and put one line on each row. Each row becomes its own file.
 

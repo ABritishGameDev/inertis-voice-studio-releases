@@ -1,6 +1,6 @@
 # Examples
 
-Copy these into Voice Studio 1.9.9.5. They were used for the samples on the front page.
+Copy these into Voice Studio 1.9.9.6. They were used for the samples on the front page.
 
 ## Characters designed in words
 

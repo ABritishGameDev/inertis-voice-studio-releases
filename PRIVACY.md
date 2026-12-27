@@ -1,6 +1,6 @@
 # Privacy
 
-This page describes what Voice Studio 1.9.9.5 does with your data. It is a factual description of the software, not a legal policy.
+This page describes what Voice Studio 1.9.9.6 does with your data. It is a factual description of the software, not a legal policy.
 
 ## In short
 

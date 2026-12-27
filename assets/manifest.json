@@ -1,68 +1,108 @@
 {
   "product": "Inertis Voice Studio",
-  "version": "1.9.9.5",
+  "version": "1.9.9.6",
   "captured": "2026-12-27",
-  "method": "Real application windows of the public release, captured on Windows Server 2025 (GitHub-hosted runner)",
+  "method": "Real windows of version 1.9.9.6, captured on Windows Server 2025 (GitHub-hosted runner)",
   "content": "Original demonstration content by Inertis Studios",
   "screenshots": [
     {
+      "file": "assets/screenshots/00-first-launch.png",
+      "version": "1.9.9.6",
+      "size": "1906x1073"
+    },
+    {
       "file": "assets/screenshots/01-generate-speech.png",
-      "version": "1.9.9.5",
+      "version": "1.9.9.6",
       "size": "1906x1073"
     },
     {
       "file": "assets/screenshots/02-voice-library.png",
-      "version": "1.9.9.5",
+      "version": "1.9.9.6",
       "size": "1906x1073"
     },
     {
       "file": "assets/screenshots/03-saved-voice.png",
-      "version": "1.9.9.5",
+      "version": "1.9.9.6",
       "size": "1906x1073"
     },
     {
       "file": "assets/screenshots/04-voice-design.png",
-      "version": "1.9.9.5",
+      "version": "1.9.9.6",
       "size": "1906x1073"
     },
     {
       "file": "assets/screenshots/05-teach-my-voice.png",
-      "version": "1.9.9.5",
+      "version": "1.9.9.6",
       "size": "1906x1073"
     },
     {
       "file": "assets/screenshots/06-waveform-editor.png",
-      "version": "1.9.9.5",
+      "version": "1.9.9.6",
       "size": "1906x1073"
     },
     {
       "file": "assets/screenshots/07-history.png",
-      "version": "1.9.9.5",
+      "version": "1.9.9.6",
       "size": "1906x1073"
     },
     {
       "file": "assets/screenshots/08-dialogue-production.png",
-      "version": "1.9.9.5",
+      "version": "1.9.9.6",
       "size": "1906x1073"
     },
     {
       "file": "assets/screenshots/09-task-manager.png",
-      "version": "1.9.9.5",
+      "version": "1.9.9.6",
       "size": "1906x1073"
     },
     {
       "file": "assets/screenshots/10-hardware.png",
-      "version": "1.9.9.5",
+      "version": "1.9.9.6",
       "size": "1906x1073"
     },
     {
       "file": "assets/screenshots/11-pronunciations.png",
-      "version": "1.9.9.5",
+      "version": "1.9.9.6",
       "size": "1906x1073"
     },
     {
       "file": "assets/screenshots/12-home.png",
-      "version": "1.9.9.5",
+      "version": "1.9.9.6",
+      "size": "1906x1073"
+    },
+    {
+      "file": "assets/screenshots/20-dialogue-write.png",
+      "version": "1.9.9.6",
+      "size": "1906x1073"
+    },
+    {
+      "file": "assets/screenshots/21-dialogue-timeline.png",
+      "version": "1.9.9.6",
+      "size": "1906x1073"
+    },
+    {
+      "file": "assets/screenshots/22-dialogue-preview.png",
+      "version": "1.9.9.6",
+      "size": "1906x1073"
+    },
+    {
+      "file": "assets/screenshots/23-dialogue-characters.png",
+      "version": "1.9.9.6",
+      "size": "1906x1073"
+    },
+    {
+      "file": "assets/screenshots/24-dialogue-compare.png",
+      "version": "1.9.9.6",
+      "size": "1906x1073"
+    },
+    {
+      "file": "assets/screenshots/25-dialogue-check.png",
+      "version": "1.9.9.6",
+      "size": "1906x1073"
+    },
+    {
+      "file": "assets/screenshots/26-dialogue-export.png",
+      "version": "1.9.9.6",
       "size": "1906x1073"
     }
   ],
@@ -89,7 +129,7 @@
     },
     {
       "file": "assets/demonstrations/overview.mp4",
-      "version": "1.9.9.5",
+      "version": "1.9.9.6",
       "edited": "Pauses changed for reading and duration; captions added"
     },
     {
@@ -100,6 +140,16 @@
     {
       "file": "assets/demonstrations/reuse-a-voice.mp4",
       "version": "1.9.9.5",
+      "edited": "Pauses changed for reading and duration"
+    },
+    {
+      "file": "assets/demonstrations/test-dialogue-timing.gif",
+      "version": "1.9.9.6",
+      "edited": "Pauses changed for reading and duration"
+    },
+    {
+      "file": "assets/demonstrations/test-dialogue-timing.mp4",
+      "version": "1.9.9.6",
       "edited": "Pauses changed for reading and duration"
     }
   ],

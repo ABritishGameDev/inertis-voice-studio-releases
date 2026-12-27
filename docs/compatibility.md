@@ -1,6 +1,6 @@
 # Compatibility
 
-For version 1.9.9.5.
+For version 1.9.9.6.
 
 ## Audio
 
@@ -18,11 +18,14 @@ English, Chinese, Japanese, Korean, German, French, Russian, Portuguese, Spanish
 
 | Tool | How it works today |
 | --- | --- |
-| **Unreal Engine, Unity, Godot** | Export WAV files and import them as you would any sound. There is no plugin or direct connection |
+| **Unreal Engine, Unity, Godot** | Export clips and a data file, then import them. Unreal Engine gets a DataTable CSV with a matching C++ header. Unity and Godot get JSON. There is no plugin or direct connection, and the files have not been tested in every engine version |
 | **Video and audio editors** | Export WAV or FLAC and import |
 | **Your own tools** | The optional Local API returns speech over HTTP, on the same computer only |
 
-Subtitle files, data tables and dialogue data are **planned**, not available.
+| Dialogue data | Formats |
+| --- | --- |
+| **Subtitles** | SRT, WebVTT |
+| **Lines, timing and choices** | CSV, JSON |
 
 ## Voice Studio files
 

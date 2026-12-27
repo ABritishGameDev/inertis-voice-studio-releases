@@ -1,6 +1,6 @@
 # Installing Voice Studio
 
-Current version: **1.9.9.5** (22 December 2026), Windows 11, 64-bit.
+Current version: **1.9.9.6** (27 December 2026), Windows 11, 64-bit.
 
 ## Before you start
 
@@ -14,7 +14,7 @@ Current version: **1.9.9.5** (22 December 2026), Windows 11, 64-bit.
 
 ## Install
 
-1. Download [`Inertis_Voice_Studio_Setup_v1.9.9.5.exe`](https://github.com/ABritishGameDev/inertis-voice-studio-releases/releases/download/v1.9.9.5/Inertis_Voice_Studio_Setup_v1.9.9.5.exe).
+1. Download [`Inertis_Voice_Studio_Setup_v1.9.9.6.exe`](https://github.com/ABritishGameDev/inertis-voice-studio-releases/releases/download/v1.9.9.6/Inertis_Voice_Studio_Setup_v1.9.9.6.exe).
 2. Check the file if you like (see below).
 3. Run it. If SmartScreen appears and you downloaded the file from this page, choose **More info**, then **Run anyway**.
 4. Choose an installation folder. It must be on a local drive, and not the drive's top level.
@@ -30,23 +30,23 @@ Current version: **1.9.9.5** (22 December 2026), Windows 11, 64-bit.
 6. Choose **Install / continue** and leave it running. The model files are checked against known SHA-256 values.
 7. Open **Inertis Voice Studio** from the Start menu.
 
-If the connection drops, run the setup again and pick the same folder. Finished downloads are reused. You can add or remove the optional parts later under **Settings > Installed components**.
+If the connection drops, setup tries again by itself. If it still stops, run it again and pick the same folder. Finished downloads are reused. You can add or remove the optional parts later under **Settings > Installed components**.
 
 ## Check the download
 
-The published SHA-256 of `Inertis_Voice_Studio_Setup_v1.9.9.5.exe` is:
+The published SHA-256 of `Inertis_Voice_Studio_Setup_v1.9.9.6.exe` is:
 
 ```
-441dec254c986c7bcd5c1d7ab54f31d191e484dbf30caf9a6dc1fbde7453d93d
+0e55dd0389f9ced3a0b140faebb8257ca59030b7b28d9bbcb9d503c94ca1666f
 ```
 
 In PowerShell, in the folder that holds the download:
 
 ```powershell
-Get-FileHash .\Inertis_Voice_Studio_Setup_v1.9.9.5.exe -Algorithm SHA256
+Get-FileHash .\Inertis_Voice_Studio_Setup_v1.9.9.6.exe -Algorithm SHA256
 ```
 
-The two values must match (upper or lower case does not matter). The same value is in `Inertis_Voice_Studio_Setup_v1.9.9.5.exe.sha256` on the [release page](https://github.com/ABritishGameDev/inertis-voice-studio-releases/releases/tag/v1.9.9.5). A matching checksum proves you have the file we published. It is not a substitute for a code signature.
+The two values must match (upper or lower case does not matter). The same value is in `Inertis_Voice_Studio_Setup_v1.9.9.6.exe.sha256` on the [release page](https://github.com/ABritishGameDev/inertis-voice-studio-releases/releases/tag/v1.9.9.6). A matching checksum proves you have the file we published. It is not a substitute for a code signature.
 
 ## Update
 
