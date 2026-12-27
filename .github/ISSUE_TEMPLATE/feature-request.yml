@@ -1,0 +1,48 @@
+name: Feature request
+description: Suggest something that would make Voice Studio more useful
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This form is public.** Please do not share passwords, access tokens, personal details, confidential project data or diagnostic files you have not checked. For a security problem, use the [private route](https://github.com/ABritishGameDev/inertis-voice-studio-releases/blob/main/SECURITY.md) instead.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem are you trying to solve?
+    validations:
+      required: true
+  - type: textarea
+    id: want
+    attributes:
+      label: What would you like Voice Studio to do?
+    validations:
+      required: true
+  - type: textarea
+    id: workflow
+    attributes:
+      label: Example workflow
+      description: Walk through how you would use it, step by step
+    validations:
+      required: false
+  - type: textarea
+    id: today
+    attributes:
+      label: What do you do today instead?
+    validations:
+      required: false
+  - type: textarea
+    id: benefit
+    attributes:
+      label: What would this change for you?
+      description: For example time saved, or something you cannot do at all now
+    validations:
+      required: false
+  - type: checkboxes
+    id: clean
+    attributes:
+      label: Before you submit
+      options:
+        - label: I have removed passwords, personal details and confidential project data from this report.
+          required: true

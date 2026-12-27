@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security problem privately
+    url: https://inertisstudios.co.uk/contact/
+    about: Please do not post security problems in a public issue.
+  - name: Troubleshooting guide
+    url: https://github.com/ABritishGameDev/inertis-voice-studio-releases/blob/main/TROUBLESHOOTING.md
+    about: Fixes for common installation and start-up problems.
+  - name: Private or business enquiries
+    url: https://inertisstudios.co.uk/contact/
+    about: Anything that should not be public.

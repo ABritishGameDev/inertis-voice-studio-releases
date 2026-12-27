@@ -1,0 +1,36 @@
+name: Documentation issue
+description: Something in these pages is wrong, missing or unclear
+title: "[Docs] "
+labels: ["documentation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This form is public.** Please do not share passwords, access tokens, personal details, confidential project data or diagnostic files you have not checked. For a security problem, use the [private route](https://github.com/ABritishGameDev/inertis-voice-studio-releases/blob/main/SECURITY.md) instead.
+  - type: input
+    id: page
+    attributes:
+      label: Which page?
+      description: A link or a file name
+      placeholder: "docs/getting-started.md"
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What is wrong or missing?
+    validations:
+      required: true
+  - type: textarea
+    id: better
+    attributes:
+      label: How would you improve it? (optional)
+    validations:
+      required: false
+  - type: checkboxes
+    id: clean
+    attributes:
+      label: Before you submit
+      options:
+        - label: I have removed passwords, personal details and confidential project data from this report.
+          required: true

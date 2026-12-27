@@ -1,0 +1,103 @@
+name: Bug report
+description: Something in Voice Studio does not work as it should
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This form is public.** Please do not share passwords, access tokens, personal details, confidential project data or diagnostic files you have not checked. For a security problem, use the [private route](https://github.com/ABritishGameDev/inertis-voice-studio-releases/blob/main/SECURITY.md) instead.
+  - type: input
+    id: version
+    attributes:
+      label: Voice Studio version
+      placeholder: "1.9.9.5"
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      description: Settings, System, About
+      placeholder: "Windows 11 25H2"
+    validations:
+      required: true
+  - type: input
+    id: hardware
+    attributes:
+      label: Hardware
+      description: Processor, memory, graphics card and its video memory
+      placeholder: "For example: 6-core processor, 16 GB memory, graphics card model"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where does it happen?
+      options:
+        - "Setup or updating"
+        - "Generate speech"
+        - "Voice library"
+        - "Teach my voice"
+        - "Production or Task manager"
+        - "Audio editor or export"
+        - "Conversation"
+        - "Local API"
+        - "Hardware or performance"
+        - "Something else"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open ...
+        2. Choose ...
+        3. See ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened instead?
+      description: Include the exact error message if there was one
+    validations:
+      required: true
+  - type: dropdown
+    id: often
+    attributes:
+      label: How often does it happen?
+      options:
+        - "Every time"
+        - "Sometimes"
+        - "Only once"
+    validations:
+      required: true
+  - type: textarea
+    id: screens
+    attributes:
+      label: Screenshots (optional)
+      description: Check that they do not show private files or names
+    validations:
+      required: false
+  - type: textarea
+    id: diag
+    attributes:
+      label: Diagnostics (optional)
+      description: Read the text first and remove anything private
+    validations:
+      required: false
+  - type: checkboxes
+    id: clean
+    attributes:
+      label: Before you submit
+      options:
+        - label: I have removed passwords, personal details and confidential project data from this report.
+          required: true
